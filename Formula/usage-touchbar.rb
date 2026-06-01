@@ -2,7 +2,7 @@ class UsageTouchbar < Formula
   desc "Claude Code, Codex, and OpenCode usage limits on the Touch Bar and CLI"
   homepage "https://github.com/neelashkannan/usage-touchbar"
   url "https://github.com/neelashkannan/usage-touchbar/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "4a88e995afe13be1ab55239c196b6f3ab507d759db4d35c8c3e071aa761d064f"
+  sha256 "735728da45f5e72b9679983fabed626cb66e525018bbab4a9445b89c2e790e1b"
   license "MIT"
 
   depends_on xcode: ["16.0", :build]
